@@ -1,0 +1,48 @@
+{
+  "name": "opencode-vercel-token-pass-auth",
+  "version": "0.1.0",
+  "description": "Magpie and OpenCode provider plugin for Vercel Token Pass via OpenResponses (/v1/responses) and /v1/credits usage tracking",
+  "type": "module",
+  "main": "./opencode.mjs",
+  "exports": {
+    ".": "./opencode2.mjs"
+  },
+  "files": [
+    "opencode.mjs",
+    "opencode2.mjs",
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "opencode-auth",
+    "vercel",
+    "token-pass",
+    "ai-gateway"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prnake/opencode-vercel-token-pass-auth.git"
+  },
+  "homepage": "https://github.com/prnake/opencode-vercel-token-pass-auth#readme",
+  "bugs": {
+    "url": "https://github.com/prnake/opencode-vercel-token-pass-auth/issues"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "magpie": {
+    "name": "Vercel Token Pass",
+    "summary": {
+      "en": "Use Vercel Token Pass featured models via AI Gateway OpenResponses (/v1/responses) with monthly & 5-hour window quota tracking from /v1/credits and strict token-pass routing by default.",
+      "zh": "通过 Vercel AI Gateway 的 OpenResponses（/v1/responses）调用 Token Pass 精选模型，支持 /v1/credits 月度额度与 5 小时窗口监控，默认锁定 token-pass 路由防止误扣余额。"
+    },
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Cpath d='M32 16L50 47H14L32 16Z' fill='%23ffffff'/%3E%3C/svg%3E",
+    "maxConcurrency": 8
+  }
+}
